@@ -46,3 +46,4 @@ def userInput = input (
 )
 echo ("Start Date: " + userInput)
 ```
+![](https://github.com/rajvimalc/date-picker-plugin/blob/master/userinput.png)
