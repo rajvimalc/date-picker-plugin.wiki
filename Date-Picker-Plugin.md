@@ -1,5 +1,4 @@
-# Date Picker Plugin
-Date Picker Plugin for Jenkins (built with Gradle)
+# Date Picker Plugin for Jenkins (built with Gradle)
 
 ### Author:
 
