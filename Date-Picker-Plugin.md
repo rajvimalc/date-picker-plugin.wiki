@@ -7,7 +7,7 @@ https://github.com/jenkinsci/date-parameter-plugin
 Thanks to Github User:
 ##### JuHyun Lee (leejaycoke)
 
-### About parameters
+### About parameters:
 
 - Name: Mandatory
   
