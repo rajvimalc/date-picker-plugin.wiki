@@ -1,38 +1,21 @@
 # Date Picker Plugin (for jenkins)
-
 Date Picker Plugin for Jenkins Pipeline (built with Gradle)
 
-### About parameter.
+### Based on the code from:
+https://github.com/jenkinsci/date-parameter-plugin
+
+Thanks to Github User:
+##### JuHyun Lee (leejaycoke)
+
+### About parameters
 
 - Date Format
 
-  This is date format like Java style like `yyyyMMdd`, `dd/MM/yyyy`, `yyyy-MM-dd HH:mm:ss` whatever you want.
+  Defaulted to ISO format `yyyy-MM-dd'T'HH:mm` (output of `<input type="datetime-local"/>`);
 
 - Default Value
 
-  You can use three types. LocalDate style, LocalDateTime style, or Just string suitable for `Date Format`
+  1. Can be blank.
 
-  1. LocalDate style example.
-
-    (Java LocalDate style but only contains plusXXX minusXXX methods.)
-
-    - `LocalDate.now();`
-    - `LocalDate.now().plusDays(1);`
-    - `LocalDate.now().minusDays(1).minusMonths(5).minusYears(1)`
-
-  2. LocalDateTime style example.
-
-    (Java LocalDateTime style but only contains plusXXX minusXXX methods.)
-
-    - `LocalDateTime.now();`
-    - `LocalDateTime.now().minusHours(1);`
-    - `LocalDateTime.now().minusDays(1).plusMonths(5).minusSeconds(50)`
-
-  3. String example.
-
-    (In this case, String must suitable for `Date Format`)
-
-    - `20170501`
-    - `12/03/1988`
-    - `2017`
-    - `2017-01-01 00:00:00`
+  2. Format: `yyyy-MM-dd'T'HH:mm`
+     Example: `2020-01-01T14:10`
