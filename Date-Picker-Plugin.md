@@ -11,11 +11,14 @@ Thanks to Github User:
 
 - Date Format
 
-  Defaulted to ISO format `yyyy-MM-dd'T'HH:mm` (output of `<input type="datetime-local"/>`);
+  Defaulted to ISO format `yyyy-MM-dd'T'HH:mm` (output of `<input type="datetime-local"/>`)
 
 - Default Value
 
   1. Can be blank.
 
   2. Format: `yyyy-MM-dd'T'HH:mm`
+
      Example: `2020-01-01T14:10`
+ 
+     Defaulted to ISO format `yyyy-MM-dd'T'HH:mm` (output of `<input type="datetime-local"/>`)
