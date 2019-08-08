@@ -9,11 +9,11 @@ Thanks to Github User:
 
 ### About parameters
 
-- Date Format
-
-  Defaulted to ISO format `yyyy-MM-dd'T'HH:mm` (output of `<input type="datetime-local"/>`)
-
-- Default Value
+- Name: Mandatory
+  
+- Description: Optional
+  
+- Default Value:
 
   1. Can be blank.
 
